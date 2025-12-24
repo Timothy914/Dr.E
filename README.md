@@ -1,4 +1,4 @@
-# Dr.E: Dual-Level Residual with Embedding for Graph-LLM Alignment
+# [AAAI-2025] Multi-view Empowered Structural Graph Wordification for Language Models
 
 ## Overview
 
