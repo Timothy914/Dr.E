@@ -1,0 +1,28 @@
+# Core dependencies
+torch>=2.0.0
+transformers>=4.35.0
+peft>=0.6.0
+bitsandbytes>=0.41.0
+
+# Graph Neural Networks
+dgl>=1.1.0
+torch-geometric>=2.4.0
+ogb>=1.3.6
+
+# Utilities
+numpy>=1.24.0
+scipy>=1.10.0
+scikit-learn>=1.3.0
+pandas>=2.0.0
+tqdm>=4.65.0
+
+# Acceleration
+accelerate>=0.24.0
+
+# Monitoring (optional)
+wandb>=0.16.0
+psutil>=5.9.0
+
+# CLI
+fire>=0.5.0
+

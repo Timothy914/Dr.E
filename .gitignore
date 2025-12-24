@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Training logs
+logs/
+*.log
+
+# Model checkpoints and outputs
+output/
+outputs/
+checkpoints/
+*.ckpt
+
+# Large data files
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+
+# Dataset files (will be downloaded automatically)
+datasets/cora/
+datasets/pubmed/
+datasets/ogbn_arxiv/
+
+# Codebook files (generated)
+ckpts/codebook*/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+# Wandb
+wandb/
+
+# Misc
+*.tar.gz
+*.zip
+optimization_summary.md
+
